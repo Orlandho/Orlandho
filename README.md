@@ -94,7 +94,7 @@ I work with AI coding agents (Claude Code, OpenAI Codex, Google Antigravity) to 
 - **Sistemas UNI:** Java Programming
 
 <details>
-<summary><b>🇵🇪 Resumen en español</b></summary>
+<summary><b>Resumen en español</b></summary>
 <br>
 
 Soy estudiante de 9.º ciclo de Ingeniería de Sistemas Computacionales en la UPN, en el tercio superior, con un promedio de 17.24. En mi pasantía en ARQ-CENTER lideré al equipo de desarrollo y obtuve 19/20 en la evaluación del empleador.
